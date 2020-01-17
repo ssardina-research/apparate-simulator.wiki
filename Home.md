@@ -11,7 +11,7 @@ APPARATE can be used for teaching purposes for students to code advanced search 
 
 You can check a video of APPARATE in action by clicking on this image
 
-[![Click to watch a video!](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://www.youtube.com/watch?v=UDjp0jNFjIY)
+[![Click to watch a video!](images/bastedland-map-suboptimal-DAS-640.jpg)](https://www.youtube.com/watch?v=UDjp0jNFjIY)
 
 
 
