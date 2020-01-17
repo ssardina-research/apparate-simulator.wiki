@@ -9,9 +9,10 @@ APPARATE is a suitable tool for testing incremental algorithms; it allows dynami
 
 APPARATE can be used for teaching purposes for students to code advanced search and execution algorithms and develop their own ones. See [AOPD-2012](https://sites.google.com/site/aopd12/assignments/assignment-3-contest) for an example.
 
-You can check a video of APPARATE in action to see how the simulator works and what can be done as the agent runs: [watch the video!](https://www.youtube.com/watch?v=UDjp0jNFjIY)
+You can check a video of APPARATE in action by clicking on this image
 
-![Watch a video!](images/bastedland-map-suboptimal-DAS-640.jpg)
+[![Click to watch a video!](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://www.youtube.com/watch?v=UDjp0jNFjIY)
+
 
 
 -------------------------------------
@@ -20,15 +21,15 @@ APPARATE contains three packages:
 
 1. **jpathplan**: set of generic classes to define path planners.
 2. **gui**: all the classes to implement the simulation and visualization.
-3. **agents**: agents that can do actions in the map, by outputing one action per simulation cycle. Agents can use path-planners.
+3. **agents**: agents that can do actions in the map, by outputting one action per simulation cycle. Agents can use path-planners.
 
 Two related projects (and repos) are:
 
-1. [Map Creator](https://bitbucket.org/ssardina-research/apparate-mapcreator): To be able to create text map files easier (e.g., from an image file done in GIMP).
-2. [Extra Agents and Path Planners](https://bitbucket.org/ssardina-research/apparate-agents-extras): Additional, more complex, agents, many of them using powerful path-planners. 
+1. [Map Creator](https://github.com/ssardina-planning/apparate-mapcreator): To be able to create text map files easier (e.g., from an image file done in GIMP).
+2. [Extra Agents and Path Planners](https://github.com/ssardina-planning/apparate-agents-extras): Additional, more complex, agents, many of them using powerful path-planners. 
 	* **NOTE:** This repo is private and requires permission.
 
-For bugs, issues, and extensions [please open an issue](https://bitbucket.org/ssardina-research/apparate-simulator/issues?status=new&status=open).
+For bugs, issues, and extensions please open an issue.
 
 **Have fun developing your agents!!!**
 
