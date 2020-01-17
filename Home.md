@@ -2,8 +2,8 @@
 
 ## Overview 
 
-APPARATE is an application package to code, simulate, and visualise various path planning algorithms, such as A*, Real-time A* or incremental path planners like D* or Moving Target. 
-To do so, the framework provides an interface to implement path finding algorithms and to run them, get statistics, and visualize them. The simulator uses [Moving-AI+](http://movingai.com/benchmarks/) maps.
+APPARATE is an application package to code, simulate, and visualize various path planning algorithms, such as A*, Real-time A* or incremental path planners like D* or Moving Target. 
+To do so, the framework provides an interface to implement pathfinding algorithms and to run them, get statistics, and visualize them. The simulator uses [Moving-AI+](http://movingai.com/benchmarks/) maps.
 
 APPARATE is a suitable tool for testing incremental algorithms; it allows dynamic changes to the environment (like adding water areas or moving the target location), via a script or the GUI interface. Also, APPARATE is able to change the path-planning algorithms on-the-fly and can handle large maps.
 
@@ -11,7 +11,7 @@ APPARATE can be used for teaching purposes for students to code advanced search 
 
 You can check a video of APPARATE in action to see how the simulator works and what can be done as the agent runs: [watch the video!](https://www.youtube.com/watch?v=UDjp0jNFjIY)
 
-![Watch a video!](https://bytebucket.org/ssardina-research/apparate-simulator/raw/c76055ddeaaa66cfbe40ad043a9d23d29877c68a/extras/screenshots/bastedland-map-suboptimal-DAS-640.jpg)
+![Watch a video!](images/bastedland-map-suboptimal-DAS-640.jpg)
 
 
 -------------------------------------
@@ -26,7 +26,7 @@ Two related projects (and repos) are:
 
 1. [Map Creator](https://bitbucket.org/ssardina-research/apparate-mapcreator): To be able to create text map files easier (e.g., from an image file done in GIMP).
 2. [Extra Agents and Path Planners](https://bitbucket.org/ssardina-research/apparate-agents-extras): Additional, more complex, agents, many of them using powerful path-planners. 
-	* **NOTE:** This repo is private and requires premission.
+	* **NOTE:** This repo is private and requires permission.
 
 For bugs, issues, and extensions [please open an issue](https://bitbucket.org/ssardina-research/apparate-simulator/issues?status=new&status=open).
 
@@ -34,11 +34,11 @@ For bugs, issues, and extensions [please open an issue](https://bitbucket.org/ss
 
 ## Sections
 
-1. [Compiling and Running APPARATE](Compiling and Running APPARATE/): for instructions how to build and run agents in the framework.
+1. [Compiling and Running APPARATE](Compiling and Running APPARATE/): for instructions on how to build and run agents in the framework.
 2. [Configuration File](Configuration File): Format of the configuration file to run the simulator.
 3. [Information on Maps](Info on Maps): includes map extensions and dynamic scripts.
 4. [Some Search Algorithms](Some path-planning algorithms): for some pointers to interesting search and path planning algorithms and techniques.
-5. The [HRTimer class](HRTimer High Resolution Timer) for high resolution timing via native interface JNI. Useful for algorithms like Deadline Aware Search (DAS) that require timing. 
+5. The [HRTimer class](HRTimer High Resolution Timer) for high-resolution timing via native interface JNI. Useful for algorithms like Deadline Aware Search (DAS) that require timing. 
 6. [Changelog](Changelog): on major releases.
  
 
