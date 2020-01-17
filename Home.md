@@ -34,7 +34,7 @@ For bugs, issues, and extensions [please open an issue](https://bitbucket.org/ss
 
 ## Sections
 
-1. [Compiling and Running APPARATE](Compiling and Running APPARATE): for instructions how to build and run agents in the framework.
+1. [Compiling and Running APPARATE](Compiling and Running APPARATE/): for instructions how to build and run agents in the framework.
 2. [Configuration File](Configuration File): Format of the configuration file to run the simulator.
 3. [Information on Maps](Info on Maps): includes map extensions and dynamic scripts.
 4. [Some Search Algorithms](Some path-planning algorithms): for some pointers to interesting search and path planning algorithms and techniques.
